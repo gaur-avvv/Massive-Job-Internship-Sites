@@ -709,6 +709,7 @@ _Jobs scraped straight from company career pages — apply before the LinkedIn f
 | **PowerToFly** | powertofly.com | Women in tech, remote |
 | **Remote Women** | remotewomen.com | Female-focused remote |
 | **Remote4Me** | remote4me.com | Tech remote aggregator |
+| **CareerBoom** | careerboom.ai | AI job search workspace with global remote job matching, ATS resume builder, and Auto Apply |
 
 ---
 
