@@ -787,6 +787,7 @@ _Jobs scraped straight from company career pages — apply before the LinkedIn f
 | **HealthJobsNationwide** | healthjobsnationwide.com | Healthcare staffing |
 | **Lab Support** | labsupport.com | Lab technicians |
 | **Kelly Scientific** | kellyscientific.com | Scientific staffing |
+| **Health Vietnam Jobs** | healthvietnam.com/jobs | Vietnam healthcare & medical jobs + clinical calculators & zero-auth MCP |
 
 ---
 
