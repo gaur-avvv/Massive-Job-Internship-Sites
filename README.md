@@ -843,6 +843,7 @@ _Jobs scraped straight from company career pages — apply before the LinkedIn f
 | **Teach.com** | teach.com | Teaching careers |
 | **TES Jobs** | tes.com/jobs | UK teaching |
 | **Education Week Jobs** | edweek.org | Education industry |
+| **k12.careers** | k12.careers | Canadian K-12 teaching jobs |
 
 ---
 
