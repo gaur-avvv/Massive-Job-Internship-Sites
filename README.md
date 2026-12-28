@@ -42,6 +42,7 @@ Contact For Renting: [Telegram](http://t.me/MrXtesion) | [Discord](https://disco
 | 28 | Global Visa Ally | Search engine over 253K+ verified sponsoring employers (premium) | [globalvisaally.com](https://www.globalvisaally.com) |
 | 29 | Topergo | Map-first job platform for EEA, Switzerland & UK; no account needed | [topergo.app](https://www.topergo.app) |
 | 30 | JobGrid.eu | Europe-first jobs scraped from career sites with freshness & salary stats | [jobgrid.eu/en](https://jobgrid.eu/en) |
+| – | Otto Sensei | Open jobs whose posts mention visa sponsorship; free search | [ottosensei.com](https://www.ottosensei.com/jobs/visa-sponsorship) |
 
 ## B. US H-1B / OPT / International Talent (31–43)
 
