@@ -1198,6 +1198,7 @@ These scrape directly from company websites—**high value targets**:
 | **CareerBliss** (careerbliss.com) | Company reviews + jobs |
 | **DirectEmployers** (directemployers.com) | Fortune 500 career sites |
 | **LinkUp** (linkup.com) | Scrapes company sites directly |
+| **OpeningsFirst** ([openingsfirst.com](https://openingsfirst.com)) | New jobs read every day from 151,000+ company career sites (US and India first); every listing names the employer. Free to browse; a free account gets one full application, then apply links need a membership |
 | **JobInventory** (jobinventory.com) | Company site aggregator |
 | **ActiveHire** (activehire.com) | Employer direct |
 | **JobHat** (jobhat.com) | Company job aggregation |
